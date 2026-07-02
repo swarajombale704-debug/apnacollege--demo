@@ -1,3 +1,3 @@
 # apnacollege--demo
-this is my first repo
-author = swaraj ombalr
+this is my first repo <br>
+author = swaraj ombale
